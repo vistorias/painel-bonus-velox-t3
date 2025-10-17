@@ -1,0 +1,41 @@
+{
+  "JULHO": {
+    "financeiro": false,
+    "qualidade": false,
+    "organizacao_da_loja": false,
+    "Liderança & Organização": false,
+    "producao_por_cidade": {
+      "SÃO LUIS": false,
+      "IMPERATRIZ": true,
+      "PEDREIRAS": true,
+      "GRAJAÚ": true,
+      "ESTREITO": true
+    }
+  },
+  "AGOSTO": {
+    "financeiro": true,
+    "qualidade": false,
+    "organizacao_da_loja": false,
+    "Liderança & Organização": false,
+    "producao_por_cidade": {
+      "SÃO LUIS": true,
+      "IMPERATRIZ": true,
+      "PEDREIRAS": true,
+      "GRAJAÚ": true,
+      "ESTREITO": false
+    }
+  },
+  "SETEMBRO": {
+    "financeiro": true,
+    "qualidade": false,
+    "organizacao_da_loja": false,
+    "Liderança & Organização": false,
+    "producao_por_cidade": {
+      "SÃO LUIS": true,
+      "IMPERATRIZ": true,
+      "PEDREIRAS": true,
+      "GRAJAÚ": true,
+      "ESTREITO": true
+    }
+  }
+}
